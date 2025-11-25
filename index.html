@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebApp TP Jenkins</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; }
+        .container { background: #f5f5f5; padding: 30px; border-radius: 10px; }
+        h1 { color: #333; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 WebApp Jenkins Pipeline</h1>
+        <p>Cette application est déployée via Jenkins CI/CD</p>
+        <p><strong>Build:</strong> <span id="build-info">Chargement...</span></p>
+    </div>
+    <script>
+        document.getElementById('build-info').textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>
